@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم تحابيش | طعم زمان بروح جديدة 🔥</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Reem+Kufi:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="fire-smoke-overlay"></div>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="brand-logo">
+                <span class="logo-text">TA<span>7</span>ABEESH</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#hero">الرئيسية</a>
+                <a href="#offers">أقوى العروض 🔥</a>
+                <a href="#interactive-menu">المنيو الرقمي</a>
+                <a href="#full-menu">لوحة الأسعار</a>
+            </nav>
+            <a href="tel:01095020641" class="btn-call-header">اطلب دليفري دلوقتي 📞</a>
+        </div>
+    </header>
+
+    <section class="hero-section" id="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <span class="hero-badge">🚀 عروض افتتاح فرع مصر الجديدة شغالة دلوقتي 🚀</span>
+                <h1 class="fire-text">طعم زمان بروح جديدة<br>أهلاً بك في <span class="glow-burn">تحابيش!</span></h1>
+                <h2>أكل شعبي على أصوله بأعلى جودة 🥩</h2>
+                <p>سندوتشات حواوشي ع الفحم، كبدة وسجق بلدي 100% غرقانين بالخلطة السرية، ومكرونات موحوحة تفتح النفس. عيش اللحظة ودوق الأكل اللي معمول بمزاج يليق بيك.</p>
+                
+                <div class="hero-features">
+                    <div class="feature-tag">🥩 لحمة بلدي 100%</div>
+                    <div class="feature-tag">🔥 مشوي ع الفحم</div>
+                    <div class="feature-tag">🥖 عيش طازة سخن</div>
+                </div>
+
+                <div class="hero-btns">
+                    <button class="btn-primary" onclick="toggleModal(true)">اطلب دليفري دلوقتي! 🛵</button>
+                    <a href="#interactive-menu" class="btn-secondary">تصفح المنيو التفاعلي</a>
+                </div>
+            </div>
+            
+            <div class="hero-image-box animate-fire-border">
+                <div class="fire-border-line"></div>
+                <img src="Kebda-box.jpg" class="hero-img" alt="وجبات تحابيش الفخمة">
+                <div class="floating-badge">مصر الجديدة 📍</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="offers-section" id="offers">
+        <div class="section-header">
+            <h2>أقوى <span class="highlight-fire">عروض الافتتاح</span> الحالية</h2>
+            <p>عروض حصرية لفترة محدودة جداً بفرع مصر الجديدة - طازة وسخن وموحوح يوصلك علطول!</p>
+        </div>
+        
+        <div class="offers-grid">
+            <div class="offer-card">
+                <div class="offer-img-box">
+                    <img src="logo.jpg" alt="لوجو تحابيش">
+                </div>
+                <div class="offer-body">
+                    <span class="offer-tag">الأكثر مبيعاً 🔥</span>
+                    <h3>حواوشي تحابيش الفاخر</h3>
+                    <p>عجين طازة من الفرن، لحمة بلدي 100%، مشوي على أصوله ع الفحم لطعم حقيقي مش كلام!</p>
+                    <button class="btn-order-item" onclick="toggleModal(true)">اطلب العرض الآن</button>
+                </div>
+            </div>
+            
+            <div class="offer-card">
+                <div class="offer-img-box">
+                    <img src="banner.jpg" alt="عرض افتتاح تحابيش">
+                </div>
+                <div class="offer-body">
+                    <span class="offer-tag">عرض لمة الصحاب 👥</span>
+                    <h3>ميكس سندوتشات كبدة وسجق وكفتة</h3>
+                    <p>سندوتشات بلدي وفرنساوي غرقانة تحابيش وصوصات، مجهزة طازة عشان تشبّعك!</p>
+                    <button class="btn-order-item" onclick="toggleModal(true)">اطلب العرض الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="interactive-menu-section" id="interactive-menu">
+        <div class="section-header">
+            <h2>المنيو <span class="highlight-fire">الرقمي السريع</span></h2>
+            <p>اضغط على أي وجبة عشان تفتح تفاصيل الطلب السريع والدليفري فوراً</p>
+        </div>
+        
+        <div class="menu-categories">
+            <div class="category-block">
+                <h3>🥖 السندوتشات (بلدي / فرنساوي)</h3>
+                <div class="menu-items-list">
+                    <div class="menu-item-row" onclick="toggleModal(true)">
+                        <span class="item-name">كبدة (بالتتبيلة السرية)</span>
+                        <span class="item-price">25 - 40 ج</span>
+                    </div>
+                    <div class="menu-item-row" onclick="toggleModal(true)">
+                        <span class="item-name">سجق شرقي أصلي</span>
+                        <span class="item-price">25 - 40 ج</span>
+                    </div>
+                    <div class="menu-item-row" onclick="toggleModal(true)">
+                        <span class="item-name">ميكس كبدة وسجق جبار</span>
+                        <span class="item-price">30 - 50 ج</span>
+                    </div>
+                    <div class="menu-item-row" onclick="toggleModal(true)">
+                        <span class="item-name">كفتة مشوية ع الفحم</span>
+                        <span class="item-price">25 - 40 ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-block">
+                <h3>🫓 حواوشي ع الفحم</h3>
+                <div class="menu-items-list">
+                    <div class="menu-item-row" onclick="toggleModal(true)">
+                        <span class="item-name">حواوشي سادة كلاسيك</span>
+                        <span class="item-price">40 - 60 ج</span>
+                    </div>
+                    <div class="menu-item-row" onclick="toggleModal(true)">
+                        <span class="item-name">حواوشي قطع السجق</span>
+                        <span class="item-price">50 - 70 ج</span>
+                    </div>
+                    <div class="menu-item-row" onclick="toggleModal(true)">
+                        <span class="item-name">حواوشي ميكس جبن سايحة</span>
+                        <span class="item-price">60 - 70 ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-block">
+                <h3>🍝 المكرونات الموحوحة</h3>
+                <div class="menu-items-list">
+                    <div class="menu-item-row" onclick="toggleModal(true)">
+                        <span class="item-name">طاجن مكرونة بالصلصة والكبدة</span>
+                        <span class="item-price">55 ج</span>
+                    </div>
+                    <div class="menu-item-row" onclick="toggleModal(true)">
+                        <span class="item-name">طاجن مكرونة بالسجق البلدي</span>
+                        <span class="item-price">55 ج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-block">
+                <h3>🍔 برجر ع الله حكايته</h3>
+                <div class="menu-items-list">
+                    <div class="menu-item-row" onclick="toggleModal(true)">
+                        <span class="item-name">برجر سادة مشوي</span>
+                        <span class="item-price">45 ج</span>
+                    </div>
+                    <div class="menu-item-row" onclick="toggleModal(true)">
+                        <span class="item-name">برجر غرقان جبنة سايحة</span>
+                        <span class="item-price">65 ج</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="full-menu-section" id="full-menu">
+        <div class="section-header">
+            <h2>لوحة <span class="highlight-fire">الأسعار والمنيو</span> الرسمي الكامل</h2>
+            <p>اضغط لتكبير صورة المنيو الأصلية لفرع مصر الجديدة بجميع التفاصيل</p>
+        </div>
+        <div class="full-menu-container animate-fire-border">
+            <div class="fire-border-line"></div>
+            <img src="menu.jpg" class="full-menu-img" alt="منيو مطعم تحابيش بالأسعار">
+        </div>
+    </section>
+
+    <div class="order-modal" id="orderModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="toggleModal(false)">&times;</span>
+            <h3>طلب دليفري <span class="glow-burn">تحابيش</span> مصر الجديدة 😋</h3>
+            <p>الأكل جاهز وسخن وموحوح ويوصلك لحد باب البيت في أسرع وقت! اضغط في أي مكان على الكارت للاتصال الفوري:</p>
+            
+            <div class="phone-card-list">
+                <a href="tel:01095020641" class="p-card" style="text-decoration: none; display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                    <span class="p-num" style="color: #fcbf49; font-size: 20px; font-weight: 900; letter-spacing: 1px;">01095020641</span>
+                    <span class="p-btn" style="background-color: #25d366; color: white; padding: 8px 16px; border-radius: 8px; font-weight: 700; font-size: 14px; display: inline-block;">اتصل الآن 📞</span>
+                </a>
+                
+                <a href="tel:01020708767" class="p-card" style="text-decoration: none; display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                    <span class="p-num" style="color: #fcbf49; font-size: 20px; font-weight: 900; letter-spacing: 1px;">01020708767</span>
+                    <span class="p-btn" style="background-color: #25d366; color: white; padding: 8px 16px; border-radius: 8px; font-weight: 700; font-size: 14px; display: inline-block;">اتصل الآن 📞</span>
+                </a>
+            </div>
+
+            <div class="loc-box">
+                <strong>📍 عنوان الفرع والمطبخ الرئيسي:</strong>
+                <p>11 شارع دمنهور، ناصية شارع إسكندرية، ميدان هارون - مصر الجديدة.</p>
+            </div>
+            <button class="btn-close-hub" onclick="toggleModal(false)">إغلاق النافذة</button>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <p>جميع الحقوق محفوظة © 2026 لمطعم <span class="glow-burn">تحابيش</span> مصر الجديدة | الشغل العالي الفوق الخيال ✨</p>
+    </footer>
+
+    <script>
+        function toggleModal(show) {
+            const modal = document.getElementById('orderModal');
+            if(show) {
+                modal.classList.add('active');
+            } else {
+                modal.classList.remove('active');
+            }
+        }
+        window.onclick = function(e) {
+            const modal = document.getElementById('orderModal');
+            if (e.target == modal) modal.classList.remove('active');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,545 @@
+/* 🛠️ تصفير الهوامش والخطوط الكبرى للموقع */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* 🎨 باليتة الألوان المستوحاة من الجمر واللهب والفحم المضيء */
+:root {
+    --bg-dark-core: #090807;
+    --bg-card-surface: #13100e;
+    --fire-red: #d62828;
+    --fire-orange: #f77f00;
+    --fire-gold: #fcbf49;
+    --fire-glow-rgb: rgba(214, 40, 40, 0.4);
+    --text-pure: #ffffff;
+    --text-muted: #aba49c;
+    --border-charcoal: #241e1a;
+}
+
+body {
+    background-color: var(--bg-dark-core);
+    color: var(--text-pure);
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* طبقة الدخان الخفيفة في الخلفية لعمق سينمائي */
+.fire-smoke-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 10% 20%, rgba(214, 40, 40, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 90% 80%, rgba(247, 127, 0, 0.02) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* 🌟 بار التنقل العلوي المضيء (Fixed Header) */
+.main-header {
+    background-color: rgba(9, 8, 7, 0.96);
+    border-bottom: 2px solid var(--border-charcoal);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.8);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-logo .logo-text {
+    font-family: 'Reem Kufi', sans-serif;
+    font-weight: 900;
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: var(--text-pure);
+}
+
+.brand-logo .logo-text span {
+    color: var(--fire-orange);
+    text-shadow: 0 0 10px rgba(247, 127, 0, 0.6);
+}
+
+.nav-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: 700;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--fire-gold);
+    text-shadow: 0 0 8px rgba(252, 191, 73, 0.5);
+}
+
+.btn-call-header {
+    background: linear-gradient(135deg, var(--fire-red), #b51a1a);
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-weight: 900;
+    font-size: 14px;
+    box-shadow: 0 4px 15px var(--fire-glow-rgb);
+    transition: 0.3s ease;
+    animation: buttonPulse 2s infinite;
+}
+
+/* 1️⃣ واجهة الترحيب العظمى الـ Hero */
+.hero-section {
+    padding: 160px 20px 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-text {
+    flex: 1.2;
+    min-width: 320px;
+}
+
+.hero-badge {
+    background-color: rgba(247, 127, 0, 0.1);
+    border: 1px solid var(--fire-orange);
+    color: var(--fire-gold);
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 900;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.hero-text h1 {
+    font-size: 54px;
+    font-weight: 900;
+    line-height: 1.25;
+    margin-bottom: 15px;
+}
+
+.glow-burn {
+    color: #fff;
+    font-family: 'Reem Kufi', sans-serif;
+    text-shadow: 0 0 10px #fff, 0 0 20px var(--fire-orange), 0 0 30px var(--fire-red);
+    animation: textFlicker 1.5s infinite alternate;
+}
+
+.hero-text h2 {
+    font-size: 26px;
+    color: var(--fire-gold);
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.hero-text p {
+    color: var(--text-muted);
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.hero-features {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.feature-tag {
+    background-color: var(--bg-card-surface);
+    border: 1px solid var(--border-charcoal);
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--fire-red), var(--fire-orange));
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 10px;
+    font-weight: 900;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 6px 20px var(--fire-glow-rgb);
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(247, 127, 0, 0.5);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid var(--border-charcoal);
+    color: var(--text-pure);
+    text-decoration: none;
+    padding: 14px 35px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: var(--border-charcoal);
+}
+
+/* 🎇 تصميم الإطار الناري الحركي الدوار للصور */
+.hero-image-box, .full-menu-container {
+    flex: 1;
+    min-width: 320px;
+    position: relative;
+    padding: 10px;
+    background-color: var(--bg-card-surface);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+}
+
+.animate-fire-border::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 0deg, transparent, var(--fire-red), var(--fire-orange), var(--fire-gold), transparent);
+    animation: rotateBorder 4s linear infinite;
+    z-index: 1;
+}
+
+.animate-fire-border::after {
+    content: '';
+    position: absolute;
+    inset: 4px;
+    background: var(--bg-card-surface);
+    border-radius: 20px;
+    z-index: 2;
+}
+
+.hero-img, .full-menu-img {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 18px;
+    display: block;
+    z-index: 3;
+    object-fit: cover;
+}
+
+.floating-badge {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    background: linear-gradient(135deg, var(--fire-orange), var(--fire-gold));
+    color: black;
+    padding: 10px 20px;
+    font-weight: 900;
+    font-size: 14px;
+    border-radius: 10px;
+    z-index: 4;
+}
+
+/* كروت العروض والمنيو */
+.offers-section, .interactive-menu-section, .full-menu-section {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 38px;
+    font-weight: 900;
+}
+
+.highlight-fire {
+    color: var(--fire-orange);
+}
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 35px;
+}
+
+.offer-card {
+    background-color: var(--bg-card-surface);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--border-charcoal);
+    transition: 0.4s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--fire-red);
+}
+
+.offer-img-box {
+    height: 260px;
+    overflow: hidden;
+}
+
+.offer-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.offer-body {
+    padding: 25px;
+}
+
+.offer-tag {
+    background-color: rgba(214, 40, 40, 0.15);
+    color: #ff4d4d;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 900;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.offer-body h3 {
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.offer-body p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn-order-item {
+    width: 100%;
+    background-color: transparent;
+    border: 2px solid var(--fire-gold);
+    color: var(--fire-gold);
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-order-item:hover {
+    background: linear-gradient(135deg, var(--fire-gold), var(--fire-orange));
+    color: black;
+}
+
+/* تنسيق المنيو الشبكي المضيء المنظم كتل ثابتة */
+.menu-categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.category-block {
+    background-color: var(--bg-card-surface);
+    border: 1px solid var(--border-charcoal);
+    padding: 25px;
+    border-radius: 16px;
+}
+
+.category-block h3 {
+    color: var(--fire-gold);
+    border-bottom: 2px solid var(--border-charcoal);
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    font-weight: 900;
+}
+
+.menu-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 10px;
+    border-bottom: 1px dashed #211c18;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.menu-item-row:hover {
+    background-color: rgba(255,255,255,0.02);
+    color: var(--fire-orange);
+}
+
+.item-name {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.item-price {
+    font-weight: 900;
+    color: var(--fire-gold);
+    background-color: rgba(214, 40, 40, 0.1);
+    border: 1px solid rgba(214, 40, 40, 0.2);
+    padding: 3px 8px;
+    border-radius: 6px;
+}
+
+/* النافذة المنبثقة الذكية وتأثير الهوفير للكروت بالكامل */
+.order-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.4s ease;
+    backdrop-filter: blur(8px);
+}
+
+.order-modal.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-content {
+    background-color: var(--bg-card-surface);
+    border: 2px solid var(--fire-orange);
+    padding: 35px;
+    border-radius: 24px;
+    width: 92%;
+    max-width: 550px;
+    position: relative;
+    text-align: right;
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    left: 25px;
+    font-size: 32px;
+    cursor: pointer;
+    color: var(--text-muted);
+}
+
+.phone-card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* تأثير الكارت بالكامل قابل للضغط للاتصال الفوري */
+.p-card {
+    background-color: var(--bg-dark-core);
+    border: 1px solid var(--border-charcoal);
+    padding: 15px 20px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.p-card:hover {
+    border-color: var(--fire-gold);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(247, 127, 0, 0.2);
+}
+
+.loc-box {
+    background-color: rgba(252, 191, 73, 0.05);
+    border: 1px solid rgba(252, 191, 73, 0.2);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.loc-box strong {
+    color: var(--fire-gold);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.btn-close-hub {
+    width: 100%;
+    background-color: var(--border-charcoal);
+    border: none;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.main-footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid var(--border-charcoal);
+    background-color: #060504;
+    color: var(--text-muted);
+}
+
+/* 🔄 الـ Keyframes للحركات والوهج الناري */
+@keyframes rotateBorder {
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes textFlicker {
+    0% { text-shadow: 0 0 10px #fff, 0 0 20px var(--fire-orange), 0 0 30px var(--fire-red); }
+    100% { text-shadow: 0 0 5px #fff, 0 0 15px var(--fire-orange), 0 0 25px var(--fire-red); }
+}
+
+@keyframes buttonPulse {
+    0% { box-shadow: 0 0 0 0 rgba(214, 40, 40, 0.5); }
+    70% { box-shadow: 0 0 0 12px rgba(214, 40, 40, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(214, 40, 40, 0); }
+}
